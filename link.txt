@@ -1,0 +1,14 @@
+1.  MovieDB API: 3c409b5e6418d3bf1ddda77a414adbb6
+
+2.  https://api.themoviedb.org/3/keyword/{keyword_id}/movies?api_key=<api_key>
+
+    https://api.themoviedb.org/3 - base url (1)
+    keyword/{keyword_id}/movies - dynamic (2)
+    ?api_key=<api_key> - api key (3)
+
+3. now playing: https://api.themoviedb.org/3/movie/now_playing
+    popular: https://api.themoviedb.org/3/movie/popular
+    top rated: https://api.themoviedb.org/3/movie/top_rated
+    upcoming: https://api.themoviedb.org/3/movie/upcoming
+    movie detail: https://api.themoviedb.org/3/movie/{movie_id}
+    search: https://api.themoviedb.org/3/search/movie
